@@ -70,14 +70,6 @@
         animation: drawLine 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.65s forwards;
       }
 
-      .divider-line {
-        stroke: #7A7A7A;
-        stroke-width: 0.8;
-        stroke-dasharray: 700;
-        stroke-dashoffset: 700;
-        animation: drawLine 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
-      }
-
       @keyframes fadeInText {
         from {
           opacity: 0;
@@ -105,9 +97,6 @@
     PATRICIA MIRABELA LEONTE
   </text>
   <line x1="115" y1="106" x2="675" y2="106" class="underline-bar" />
-
-  
-  <line x1="115" y1="154" x2="885" y2="154" class="divider-line" />
 
   
   <text x="500" y="196" text-anchor="middle" class="sec-title">BACKEND · ENGINEERING</text>
