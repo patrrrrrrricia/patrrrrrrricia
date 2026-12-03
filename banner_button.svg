@@ -1,0 +1,103 @@
+<svg width="1000" height="360" viewBox="0 0 1000 360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="baseSoft2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96" />
+      <stop offset="55%" stop-color="#F7F7F7" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#CFCFCF" stop-opacity="0.72" />
+    </linearGradient>
+
+    
+    <radialGradient id="topRightFade2" cx="88%" cy="14%" r="72%" fx="88%" fy="14%">
+      <stop offset="0%" stop-color="#9E9E9E" stop-opacity="0.34" />
+      <stop offset="42%" stop-color="#C8C8C8" stop-opacity="0.16" />
+      <stop offset="75%" stop-color="#EFEFEF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+
+    <style>
+      .sec-title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        fill: #2B2B2B;
+        letter-spacing: 6px;
+      }
+      .item-label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        letter-spacing: 4.5px;
+      }
+      .tone-dark {
+        fill: #1A1A1A;
+      }
+      .tone-mid {
+        fill: #4A4A4A;
+      }
+      .tone-soft {
+        fill: #6E6E6E;
+      }
+      .sec-line {
+        stroke: #6E6E6E;
+        stroke-width: 1;
+      }
+      .item-line {
+        stroke: #5A5A5A;
+        stroke-width: 1;
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1000" height="360" fill="url(#baseSoft2)" />
+  <rect x="0" y="0" width="1000" height="360" fill="url(#topRightFade2)" />
+
+  
+  <text x="500" y="54" text-anchor="middle" class="sec-title">BACKEND · ENGINEERING</text>
+  <line x1="360" y1="66" x2="575" y2="66" class="sec-line" />
+
+  
+  <text x="165" y="114" text-anchor="middle" class="item-label tone-mid">JAVA</text>
+  <line x1="115" y1="124" x2="195" y2="124" class="item-line" />
+
+  
+  <text x="335" y="114" text-anchor="middle" class="item-label tone-dark">SPRING BOOT</text>
+  <line x1="255" y1="124" x2="385" y2="124" class="item-line" />
+
+  
+  <text x="515" y="114" text-anchor="middle" class="item-label tone-dark">MYSQL</text>
+  <line x1="460" y1="124" x2="545" y2="124" class="item-line" />
+
+  
+  <text x="665" y="114" text-anchor="middle" class="item-label tone-soft">VHDL</text>
+  <line x1="618" y1="124" x2="692" y2="124" class="item-line" />
+
+  
+  <text x="815" y="114" text-anchor="middle" class="item-label tone-mid">XILINX</text>
+  <line x1="762" y1="124" x2="845" y2="124" class="item-line" />
+
+  
+  <text x="500" y="206" text-anchor="middle" class="sec-title">FRONTEND · DESIGN</text>
+  <line x1="370" y1="218" x2="565" y2="218" class="sec-line" />
+
+  
+  <text x="155" y="266" text-anchor="middle" class="item-label tone-dark">HTML</text>
+  <line x1="108" y1="276" x2="182" y2="276" class="item-line" />
+
+  
+  <text x="275" y="266" text-anchor="middle" class="item-label tone-mid">CSS</text>
+  <line x1="234" y1="276" x2="298" y2="276" class="item-line" />
+
+  
+  <text x="425" y="266" text-anchor="middle" class="item-label tone-dark">BOOTSTRAP</text>
+  <line x1="348" y1="276" x2="472" y2="276" class="item-line" />
+
+  
+  <text x="575" y="266" text-anchor="middle" class="item-label tone-soft">GIT</text>
+  <line x1="536" y1="276" x2="596" y2="276" class="item-line" />
+
+  
+  <text x="765" y="266" text-anchor="middle" class="item-label tone-dark">DESIGN · RESPONSIVE</text>
+  <line x1="655" y1="276" x2="835" y2="276" class="item-line" />
+</svg>
